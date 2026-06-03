@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Amja Maithili</h1>
-<h3 align="center">A passionate full stack/AI developer from India</h3>
+<h3 align="center">A passionate full stack/AI developer from Hyderabad,India!!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amjamaithili&label=Profile%20views&color=0e75b6&style=flat" alt="amjamaithili" /> </p>
 
@@ -12,7 +12,6 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/amja maithili" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amja maithili" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/500005" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="500005" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
