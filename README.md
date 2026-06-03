@@ -1,4 +1,14 @@
-<h1 align="center">Hi 👋, I'm Amja Maithili</h1>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amjamaithili" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=amjamaithili&show_icons=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amjamaithili" />
+</p><h1 align="center">Hi 👋, I'm Amja Maithili</h1>
 <h3 align="center">A passionate full stack/AI developer from Hyderabad,India!!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amjamaithili&label=Profile%20views&color=0e75b6&style=flat" alt="amjamaithili" /> </p>
