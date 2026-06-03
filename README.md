@@ -1,13 +1,3 @@
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amjamaithili" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amjamaithili&show_icons=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amjamaithili" />
 </p><h1 align="center">Hi 👋, I'm Amja Maithili</h1>
 <h3 align="center">A passionate full stack/AI developer from Hyderabad,India!!</h3>
 
